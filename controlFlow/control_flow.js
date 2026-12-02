@@ -42,3 +42,17 @@ console.log("User Category: ", userCategory);
 let isAuthenticated = true;
 let authenticationStatus = isAuthenticated ? "Authenticated" : "Not authenticated";
 console.log ("Authentication Status:", authenticationStatus);
+
+//Practice task.
+let user = "Employee";
+let accessMessage;
+if (user === "Employee"){ 
+    accessMessage ="Dietary Services";
+} else if(user === "Enrolled Member"){
+    accessMessage ="Dietary Services and one-on-one interaction with a dietician.";
+} else if (user === "Subscriber"){
+    accessMessage ="Dietary Services";
+} else{ 
+    accessMessage ="You need to enroll or subscribe to avail this facility";
+} 
+console.log("Access Message:", accessMessage);
